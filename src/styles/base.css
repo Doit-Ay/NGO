@@ -1,0 +1,26 @@
+:root {
+  --maxw: 1120px;
+  --gap: 16px;
+  --radius: 14px;
+  --bg: #ffffff;
+  --text: #111213;
+  --muted: #5b6470;
+  --line: #e9edf2;
+  --brand: #0f172a; /* deep navy */
+  --brand-2: #2563eb; /* blue accent */
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: var(--bg);
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+h1, h2, h3 { margin: 0 0 10px; }
+p { margin: 0 0 12px; color: var(--muted); }
